@@ -38,12 +38,22 @@ The command runs both halves of your gamemode in-process, as singleplayer does. 
 - `MyServerGamemode` runs on the server: it decides the result. Never trust a client's claim without checking it.
 - They talk with TightPack records (`ClientEvent`, `ServerEvent`).
 
+## Players and teams
+
+```csharp
+[assembly: Gamemode(Name = "Capture", Description = "...", MinPlayers = 2, Teams = 2)]
+```
+
+- `MinPlayers`: people needed to start, not counting bots. Above 1, the gamemode is only offered online.
+- `Teams`: 2 to 4, or 0 for none. Players pick a team in the lobby. Read it from `Info.Team` on the client and
+  `Team` on the server's player info; it starts at 1. `GamemodeTeams` has the names and colors.
+
 ## Publishing
 
 Upload `gamemode.dll` on the Archive website with the type **Gamemode**. Only the assembly is published, not the rest
 of the folder. Campaigns can then use it: pick it from the Archive tab of the campaign editor, or write
-`gamemode(archive/<hash>)` in a campaign file. Online lobbies do not offer community gamemodes; players who want one
-installed locally copy the built folder under `data/gamemodes/`.
+`gamemode(archive/<hash>)` in a campaign file. Free play and online lobbies list it under **More gamemodes**. Races in
+a community gamemode earn no rating, items or achievements.
 
 
 ## Sandbox
