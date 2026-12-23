@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <!-- The folder name the game loads this plugin by. Change it before you share the plugin. -->
+        <PluginId>my-gamemode</PluginId>
+        <PluginKind>gamemode</PluginKind>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="NFMWorld.PluginSdk" Version="$(NfmWorldSdkVersion)" />
+    </ItemGroup>
+
+</Project>

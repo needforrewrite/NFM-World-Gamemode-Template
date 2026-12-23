@@ -1,0 +1,6 @@
+<!-- Copy to Local.props and point at your game folder (the one holding data/). -->
+<Project>
+    <PropertyGroup>
+        <NfmWorldDir>C:/Games/NFMWorld</NfmWorldDir>
+    </PropertyGroup>
+</Project>

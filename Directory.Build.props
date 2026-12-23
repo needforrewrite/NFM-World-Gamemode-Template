@@ -1,0 +1,11 @@
+<Project>
+
+    <PropertyGroup>
+        <!-- The SDK version must match the game you test against; pin it once you release. -->
+        <NfmWorldSdkVersion Condition="'$(NfmWorldSdkVersion)' == ''">*-*</NfmWorldSdkVersion>
+    </PropertyGroup>
+
+    <!-- Personal settings such as NfmWorldDir; not committed. -->
+    <Import Project="Local.props" Condition="Exists('Local.props')" />
+
+</Project>
