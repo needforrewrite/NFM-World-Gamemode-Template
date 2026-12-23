@@ -38,8 +38,12 @@ The command runs both halves of your gamemode in-process, as singleplayer does. 
 - `MyServerGamemode` runs on the server: it decides the result. Never trust a client's claim without checking it.
 - They talk with TightPack records (`ClientEvent`, `ServerEvent`).
 
-Gamemodes cannot be picked in the menus or published to the Archive yet; players install the built folder under
-`data/gamemodes/`.
+## Publishing
+
+Upload `gamemode.dll` on the Archive website with the type **Gamemode**. Only the assembly is published, not the rest
+of the folder. Campaigns can then use it: pick it from the Archive tab of the campaign editor, or write
+`gamemode(archive/<hash>)` in a campaign file. Online lobbies do not offer community gamemodes; players who want one
+installed locally copy the built folder under `data/gamemodes/`.
 
 
 ## Sandbox
